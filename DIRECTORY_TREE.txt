@@ -1,0 +1,36 @@
+.
+├── ARCHITECTURE.md
+├── ARCHITECTURE.pdf
+├── DIRECTORY_TREE.txt
+├── LICENSE
+├── PROJECT_SUMMARY.md
+├── PROJECT_SUMMARY.pdf
+├── QUICKSTART.md
+├── QUICKSTART.pdf
+├── README.md
+├── config
+│   ├── config.yaml.example
+│   └── system_prompt.txt
+├── logs
+├── requirements.txt
+├── run_discord_bot.py
+├── run_web_interface.py
+├── setup.bat
+├── src
+│   ├── __init__.py
+│   ├── ai_core.py
+│   ├── command_executor.py
+│   ├── discord_bot.py
+│   ├── utils.py
+│   └── web_interface.py
+├── start_discord_bot.bat
+├── start_web_interface.bat
+├── test_system.py
+└── web
+    ├── static
+    │   ├── css
+    │   └── js
+    └── templates
+        └── index.html
+
+9 directories, 25 files
